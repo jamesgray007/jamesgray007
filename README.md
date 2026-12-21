@@ -1,28 +1,12 @@
-
 # James Gray
-James Gray transforms organizations through data & AI strategy and products, drawing on over three decades of leadership as CIO, CPO, and head of data engineering and data science teams at both global enterprises and high-growth startups.
 
-At Microsoft, James spent a decade leading strategy and development of global data systems that powered critical business decisions across sales, marketing, customer support, and consulting. He now guides organizations through data and AI transformations as founder of JamesGray.AI, providing consulting, fractional leadership, and learning experiences. His Hands-on AI for Leaders course has trained hundreds of leaders and professionals worldwide.
+**Empowering leaders and professionals to grow with AI.**
+Master AI. Master yourself. Build what matters.
 
-As a course facilitator for Berkeley Haas Data Strategy and AI Strategy programs, James helps executives design actionable capstone deliverables—including data and AI roadmaps—for immediate implementation. His teaching combines deep practitioner experience with academic rigor, enabling leaders to move confidently from strategy to execution.
+I teach hands-on AI to leaders and their teams through live cohort courses on Maven, workshops and private programs, and I coach leaders one-on-one. More than 1,000 leaders and professionals from 400+ companies across 40+ countries have taken my courses, rated 4.8/5. I also teach data and AI strategy at UC Berkeley Haas Executive Education, where I've worked with more than 3,000 executives.
 
-James earned his BS in Electrical Engineering from Union College, MBA from Berkeley Haas, and MS in Information and Data Science from UC Berkeley. He is a certified leadership and performance coach through Brown University.
+Before JamesGray.AI, I spent nearly a decade at Microsoft as a data scientist and IT director, building the data and analytics platforms the business ran on. I then served as Chief Product Officer and Chief Information Officer across global enterprises and high-growth startups. I'm also co-founder and Chief Growth Officer of the Open Intelligence Network, building a global network and platform for confidential AI.
 
-[Web](https://jamesgray.ai)  
-[Courses](https://courses.jamesgray.ai)  
-[Hugging Face](https://huggingface.co/jamesgray007)
+BS in Electrical Engineering, Union College. MBA, Berkeley Haas. MS in Information and Data Science, UC Berkeley. Leadership and performance coaching certification, Brown University.
 
-<!--
-**jamesgray007/jamesgray007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Web](https://jamesgray.ai) · [Courses](https://maven.com/james-gray) · [Hands-On AI Playbook](https://handsonai.info) · [Hugging Face](https://huggingface.co/jamesgray007)
