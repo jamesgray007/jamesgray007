@@ -1,6 +1,6 @@
 # James Gray
 
-**Empowering leaders and professionals to grow with AI.**
+**Empowering leaders to grow their business with AI | Berkeley AI Instructor + Certified Leadership Coach.**
 Master AI. Master yourself. Build what matters.
 
 I teach hands-on AI to leaders and their teams through live cohort courses on Maven, workshops and private programs, and I coach leaders one-on-one. More than 1,000 leaders and professionals from 400+ companies across 40+ countries have taken my courses, rated 4.8/5. I also teach data and AI strategy at UC Berkeley Haas Executive Education, where I've worked with more than 3,000 executives.
